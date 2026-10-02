@@ -1,0 +1,50 @@
+[
+  {
+    "nome": "Período de Inscrição",
+    "tipos": [
+      {
+        "descricao": "",
+        "pessoas": [
+          "O período para inscrições será das 8h do dia 16 de março às 20h do dia 18 de março de 2026.",
+          "Link do formulário de inscrição: https://forms.gle/1MFmtk3BJDAyXkZE7"
+        ]
+      }
+    ]
+  },
+  {
+    "nome": "Resultado Final",
+    "tipos": [
+      {
+        "descricao": "Candidatas/os homologadas/os – CC1",
+        "pessoas": [
+          "Alaide Bittencourt Nascimento",
+          "Beatriz Nascimento Nichio",
+          "Bruno Cardoso de Jesus",
+          "Clara Luize Alves Santana",
+          "Cleisson Santos Gonçalves",
+          "Crisna Rodrigues Cardoso",
+          "Edna Maria dos Santos",
+          "Gustavo dos Santos Abade",
+          "Maria de Fatima Souza Soledade",
+          "Matheus Santiago Dutra",
+          "Mayne Nascimento Aleuia",
+          "Ruth Damares de Carvalho Santos",
+          "Sabrina Santos Oliveira",
+          "Stephanie dos Santos Silva",
+          "Vinicius Bezerra Lopes"
+        ]
+      },
+      {
+        "descricao": "Candidatas/os homologadas/os – CC2",
+        "pessoas": [
+          "Artur Henrique Pereira Santos",
+          "Eliel Pinheiro dos Santos",
+          "Gabriel dos Santos Pires",
+          "Geovana Pires Lima",
+          "Lorena Roberta Soares da Cruz",
+          "Sofhia Barros Lima"
+        ]
+      }
+    ]
+  }
+]
